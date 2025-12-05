@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.template.RuzLoader
+Exec=/usr/bin/ru.template.RuzLoader
+Name=RuzLoader
+Name[ru]=РузЗагрузчик
+
+[X-Application]
+Permissions=PushNotifications;Internet
+OrganizationName=ru.template
+ApplicationName=RuzLoader
+ExecDBus=/usr/bin/ru.template.RuzLoader
